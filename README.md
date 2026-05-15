@@ -20,4 +20,4 @@ Sou um entusiasta de segurança defensiva focado em monitoramento, hardening e r
 ---
 
 ### 📊 Estatísticas
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=isac-coelho&show_icons=true&theme=dark)
+[![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=isac-coelho&show_icons=true&theme=dark&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
